@@ -7,8 +7,8 @@ Welcome to the learning_transform911_hawaiii wiki!
 
 
 # UIPA Requests
-* (Hawaii County)[https://uipa.org/request/911-records/]
-* (Honolulu County)[https://uipa.org/request/911-records-1/]
+* [Hawaii County](https://uipa.org/request/911-records/)
+* [Honolulu County](https://uipa.org/request/911-records-1/)
 
 # References:
 
