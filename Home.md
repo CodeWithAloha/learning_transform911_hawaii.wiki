@@ -4,6 +4,7 @@ The discovery for this repo was inspired by Code for Americaʻs 2021 National
 https://www.codeforamerica.org/national-day-of-civic-hacking/ndoch-2021/
 From the site:
 *On September 18, Code for America will host our 9th annual National Day of Civic Hacking, including a kick-off event with experts in the field, coordinated action-teams dedicated to data, analysis, research, design and more, a lunch-and-learn, and closing remarks. We welcome people of all skill levels, and new and returning volunteers alike. There will be actions available to leverage different skills, technical and nontechnical.*
+
 Ongoing data projects and efforts across Code for America are being collected here: https://data.world/codeforamerica
 
 # Our learning objectives are:
